@@ -1,0 +1,5 @@
+# Arquivos gerados automaticamente pelo NetBeans
+build/
+dist/
+nbproject/private/
+*.class
